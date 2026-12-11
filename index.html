@@ -4,7 +4,7 @@
 <style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1b1b1b}h1{color:#0B6E66}h2{margin-top:2rem}</style></head>
 <body>
 <h1>Smart Device Doctor – Privacy Policy</h1>
-<p><em>Effective date: December 11, 2026</em></p>
+<p><em>Effective date: December 11, 2026 (updated: Accessibility service for Auto clean)</em></p>
 <p>Smart Device Doctor ("the app", package <code>com.ka.smart_device_doctor</code>) is a device diagnostics tool published by KA. This policy explains how the app handles information.</p>
 
 <h2>Summary</h2>
@@ -16,6 +16,7 @@
 <li><strong>Photos, videos, audio and files</strong> (READ_MEDIA_* permissions, folders you grant) – read only to measure storage use and find large or duplicate files that you may choose to delete. File contents are never uploaded.</li>
 <li><strong>App usage statistics</strong> (Usage Access, only if you grant it) – used to show which apps consume battery, data or storage.</li>
 <li><strong>Microphone, location, camera, vibration</strong> – used only during hardware tests you start yourself (e.g. microphone test, GPS test). Nothing is recorded or stored after the test.</li>
+<li><strong>Accessibility service "Auto clean"</strong> (AccessibilityService API, only if you turn it on) – used only by Full cleanup, after you tick apps and tap Clean. For each app you ticked, the service opens that app's system App info page and presses "Clear cache" or "Force stop" for you. It reads only the on-screen labels of that Settings page, only while a cleanup you started is running. It never presses "Clear data", never reads other apps, your messages or what you type, stores nothing and sends nothing off your device. It is not used for any other purpose, and you can turn it off at any time in Settings → Accessibility.</li>
 <li><strong>Notifications</strong> – used for optional local alerts (e.g. overheating).</li>
 </ul>
 <p>Scan history and reports are stored in the app's private storage on your device. You can delete them in the app or by uninstalling it. Reports leave your device only if you choose to share them.</p>
